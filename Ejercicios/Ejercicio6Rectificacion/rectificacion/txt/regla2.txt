@@ -1,0 +1,21 @@
+# Generado por referencias.py
+# Imagen: regla2.png.
+# Unidades: centímetros.
+
+# Esquinas del rectángulo en la imagen.
+# Orden: esquina superior izquierda, superior derecha, inferior derecha, inferior izquierda.
+
+ref 264 384 0 0 regla2_si
+ref 380 336 8.6 0 regla2_sd
+ref 413 416 8.6 5.4 regla2_id
+ref 291 467 0 5.4 regla2_ii
+
+mark regla2_si 264 384
+mark regla2_sd 380 336
+mark regla2_id 413 416
+mark regla2_ii 291 467
+
+pair regla2_si regla2_sd ancho_sup
+pair regla2_si regla2_ii alto_izq
+pair regla2_sd regla2_id alto_dcha
+pair regla2_id regla2_ii ancho_inf

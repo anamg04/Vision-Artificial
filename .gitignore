@@ -1,0 +1,18 @@
+# 1. Ignorar todo el contenido de la raíz
+/*
+
+# 2. Permitir el archivo .gitignore
+!.gitignore
+
+# 3. Decirle a Git que SÍ entre en las carpetas padre
+!/Ejercicios/
+!/Entrega/
+
+# 4. Ignorar todo lo demás dentro de las carpetas padre...
+/Ejercicios/*
+/Entrega/*
+
+# 5. ...EXCEPTO tus 2 subcarpetas y el archivo PDF
+!/Ejercicios/Ejercicio5DL/
+!/Ejercicios/Ejercicio6Rectificacion/
+!/Entrega/memoria_via.pdf

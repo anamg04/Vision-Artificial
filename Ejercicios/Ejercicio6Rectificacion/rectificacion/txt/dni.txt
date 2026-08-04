@@ -1,0 +1,21 @@
+# Generado por referencias.py
+# Imagen: dni.png.
+# Unidades: centímetros.
+
+# Esquinas del rectángulo en la imagen.
+# Orden: esquina superior izquierda, superior derecha, inferior derecha, inferior izquierda.
+
+ref 232 230 0 0 dni_si
+ref 468 306 8.6 0 dni_sd
+ref 350 423 8.6 5.4 dni_id
+ref 94 296 0 5.4 dni_ii
+
+mark dni_si 232 230
+mark dni_sd 468 306
+mark dni_id 350 423
+mark dni_ii 94 296
+
+pair dni_si dni_sd ancho_sup
+pair dni_si dni_ii alto_izq
+pair dni_sd dni_id alto_dcha
+pair dni_id dni_ii ancho_inf

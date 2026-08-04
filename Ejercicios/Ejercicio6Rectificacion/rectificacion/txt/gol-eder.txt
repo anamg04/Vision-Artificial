@@ -1,0 +1,16 @@
+# Generado por referencias.py
+# Imagen: gol-eder.png.
+# Unidades: metros.
+
+ref 33 224 0 0 ref1
+ref 321 119 40.32 0 ref2
+ref 119 108 40.32 16.5 ref3
+ref 126 153 20.16 5.5 ref4
+
+mark ref1 33 224
+mark ref2 321 119
+mark ref3 119 108
+mark ref4 126 153
+
+pair ref1 ref2 40.32
+pair ref2 ref3 16.5

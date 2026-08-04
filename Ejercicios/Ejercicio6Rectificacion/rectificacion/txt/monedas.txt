@@ -1,0 +1,21 @@
+# Generado por referencias.py
+# Imagen: monedas.png.
+# Unidades: centímetros.
+
+# Esquinas del rectángulo en la imagen.
+# Orden: esquina superior izquierda, superior derecha, inferior derecha, inferior izquierda.
+
+ref 356 320 0 0 monedas_si
+ref 508 274 8.6 0 monedas_sd
+ref 543 374 8.6 5.4 monedas_id
+ref 389 429 0 5.4 monedas_ii
+
+mark monedas_si 356 320
+mark monedas_sd 508 274
+mark monedas_id 543 374
+mark monedas_ii 389 429
+
+pair monedas_si monedas_sd ancho_sup
+pair monedas_si monedas_ii alto_izq
+pair monedas_sd monedas_id alto_dcha
+pair monedas_id monedas_ii ancho_inf

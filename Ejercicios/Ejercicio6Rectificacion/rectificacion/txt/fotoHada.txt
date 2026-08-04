@@ -1,0 +1,21 @@
+# Generado por referencias.py
+# Imagen: fotoHada.png.
+# Unidades: centímetros.
+
+# Esquinas del rectángulo en la imagen.
+# Orden: esquina superior izquierda, superior derecha, inferior derecha, inferior izquierda.
+
+ref 291 299 0 0 fotoHada_si
+ref 385 263 8.6 0 fotoHada_sd
+ref 420 311 8.6 5.4 fotoHada_id
+ref 318 355 0 5.4 fotoHada_ii
+
+mark fotoHada_si 291 299
+mark fotoHada_sd 385 263
+mark fotoHada_id 420 311
+mark fotoHada_ii 318 355
+
+pair fotoHada_si fotoHada_sd ancho_sup
+pair fotoHada_si fotoHada_ii alto_izq
+pair fotoHada_sd fotoHada_id alto_dcha
+pair fotoHada_id fotoHada_ii ancho_inf

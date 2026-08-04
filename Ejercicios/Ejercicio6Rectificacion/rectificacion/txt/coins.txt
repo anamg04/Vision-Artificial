@@ -1,0 +1,21 @@
+# Generado por referencias.py
+# Imagen: coins.png.
+# Unidades: centímetros.
+
+# Esquinas del rectángulo en la imagen.
+# Orden: esquina superior izquierda, superior derecha, inferior derecha, inferior izquierda.
+
+ref 321 464 0 0 coins_si
+ref 468 257 8.6 0 coins_sd
+ref 627 311 8.6 5.4 coins_id
+ref 508 563 0 5.4 coins_ii
+
+mark coins_si 321 464
+mark coins_sd 468 257
+mark coins_id 627 311
+mark coins_ii 508 563
+
+pair coins_si coins_sd ancho_sup
+pair coins_si coins_ii alto_izq
+pair coins_sd coins_id alto_dcha
+pair coins_id coins_ii ancho_inf
